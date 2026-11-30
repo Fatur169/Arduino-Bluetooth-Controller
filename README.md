@@ -1,8 +1,3 @@
 # Arduino-Bluetooth-Controller
 
-An Android application developed using MIT App Inventor 
-to control Arduino devices remotely through a mobile interface.
-
-**Built with:** MIT App Inventor
-**Platform:** Android
-**Category:** IoT & Embedded Systems
+![MIT App Inventor](https://img.shields.io/badge/Built%20With-MIT%20App%20Inventor-5E2CA5?style=for-the-badge)
