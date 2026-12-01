@@ -4,7 +4,7 @@
 
 <h2 align="center">Block </h2>
 <p align="center">
-  <img src="screenshots/MIT_APP.png" width="400">
+  <img src="screenshots/MIT_APP.png" width="900">
 </p>
 
 
